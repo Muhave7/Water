@@ -1,0 +1,17 @@
+
+# Parâmetros do projeto
+random_seed: 42
+paths:
+  raw: data/raw
+  processed: data/processed
+  models: models
+  reports: reports
+simulation:
+  n_samples: 5000
+  leak_ratio: 0.06   # proporção de fugas/furtos simuladas
+  sensors: 5         # número de sensores (pressão/caudal) simulados
+model:
+  isolation_forest:
+    n_estimators: 200
+    contamination: 0.06  # usar a mesma ordem da taxa de fugas simuladas (pode ajustar)
+    max_samples: auto
